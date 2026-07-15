@@ -1,0 +1,6 @@
+{
+  "name": "NEBAS Luxury Fashion",
+  "description": "An ultra-premium, cinematic digital-art storytelling boutique for NEBAS, showcasing avant-garde modern luxury fashion, couture, and tactile textile craft with active AI-stylist support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

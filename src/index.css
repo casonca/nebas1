@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600;750&family=JetBrains+Mono:wght@300;450&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  /* NEBAS Color Accents */
+  --color-gold: #d4af37;
+  --color-gold-muted: rgba(212, 175, 55, 0.4);
+  --color-gold-dim: #9c802b;
+  --color-beige-warm: #dfd5c6;
+  --color-charcoal: #151516;
+  --color-obsidian: #09090a;
+}
+
+/* Custom Scroll Handling & Hide bar rules for immersive fashion slides */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+/* Native pointer styling restoration */
+
+/* Luxury glow highlights */
+@keyframes luxuryPulse {
+  0%, 100% {
+    opacity: 0.15;
+    filter: blur(100px);
+  }
+  50% {
+    opacity: 0.35;
+    filter: blur(120px);
+  }
+}
+
+.ambient-glow-beige {
+  background: radial-gradient(circle, rgba(223, 213, 198, 0.15) 0%, rgba(0,0,0,0) 70%);
+  animation: luxuryPulse 8s ease-in-out infinite;
+}
+
+.ambient-glow-gold {
+  background: radial-gradient(circle, rgba(212, 175, 55, 0.1) 0%, rgba(0,0,0,0) 75%);
+  animation: luxuryPulse 12s ease-in-out infinite alternate;
+}
+
+/* Cinematic scanner laser line simulation */
+@keyframes laserSweep {
+  0% { transform: translateY(-100%); opacity: 0; }
+  15% { opacity: 0.4; }
+  85% { opacity: 0.4; }
+  100% { transform: translateY(100%); opacity: 0; }
+}
+.laser-beam {
+  animation: laserSweep 4.5s cubic-bezier(0.25, 1, 0.5, 1) infinite;
+}
+
+/* Cinematic mask reveals */
+.mask-reveal {
+  clip-path: inset(0 0 0 0);
+  transition: clip-path 1.2s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.mask-hidden {
+  clip-path: inset(100% 0 0 0);
+}
+
+/* Custom background page transitions */
+.bg-transition {
+  transition: background-color 1.5s cubic-bezier(0.25, 1, 0.5, 1), color 1.2s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* Grid lines for architectural blueprint vibes */
+.blueprint-grid {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+}
+
